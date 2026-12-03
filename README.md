@@ -1,6 +1,6 @@
 Cloned from https://github.com/anno-mods/anno-117-calculator
   
-release: v5.0 - 2b5778e - Nov 18, 2026 (Live Game Connection) \
+release: v5.0 - 2b5778e - Nov 18, 2026 (Game Update 3.0.1) \
 ~~release: v4.0 - 520ce4e - Nov 5, 2026 (Game Update 3.0)~~ \
 ~~release: v3.1 - 16ce9aa - Sept 19, 2026 (Game Update 2.1)~~  \
 ~~release: v3.0 - 28969c3 - Aug 20, 2026 (Game Update 2.0)~~\
